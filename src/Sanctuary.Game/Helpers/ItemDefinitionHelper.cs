@@ -20,6 +20,7 @@ public static class ItemDefinitionHelper
     public const int MysteryChestItem = 28;
     public const int MysteryKeyId = 78137;
     public const int CustomizationItemType = 17;
+    public const int StyleCardItemType = 12;
     public const int MaxPurchaseQuantity = 100;
 
     // How many different items a character can own; every one is loaded at login.

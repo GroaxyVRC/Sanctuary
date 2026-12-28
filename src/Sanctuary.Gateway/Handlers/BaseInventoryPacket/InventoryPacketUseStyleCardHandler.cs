@@ -62,7 +62,7 @@ public static class InventoryPacketUseStyleCardHandler
             return;
         }
 
-        if (clientItemDefinition.Type != ItemDefinitionHelper.CustomizationItemType)
+        if (clientItemDefinition.Type != ItemDefinitionHelper.StyleCardItemType)
         {
             _logger.LogWarning("User tried to use an item that isn't a style card. {guid} {definition}", connection.Player.Guid, clientItem.Definition);
             return;
